@@ -58,6 +58,8 @@
         android:layout_height="wrap_content"
         android:text="DALEJ"
         android:textColor="@color/white"
-        android:layout_gravity="center"/>
+        android:layout_gravity="center"
+        android:id="@+id/przycisk"
+        android:onClick="dzial"/>
 
 </LinearLayout>
